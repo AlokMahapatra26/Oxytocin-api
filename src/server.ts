@@ -109,6 +109,10 @@ app.post('/api/proxy', async (req: Request, res: Response) => {
     }
 });
 
+app.get("/", (req, res) => {
+  res.send("Server is OK");
+});
+
 // Get all collections for user
 app.get('/api/collections', verifyUser, async (req: Request, res: Response) => {
     try {
